@@ -3,6 +3,18 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
+homepage_title: "Maxime Adolphe — AI & Cognitive Science Researcher" # <title> of the home page (search results)
+# Facts about you for search engines (schema.org Person on the home page)
+person:
+  job_title: Postdoctoral Researcher
+  works_for:
+    - name: CEA
+      url: https://www.cea.fr
+  alumni_of:
+    - name: Inria (Flowers team)
+      url: https://flowers.inria.fr
+    - name: Université de Bordeaux
+      url: https://www.u-bordeaux.fr
 first_name: Maxime
 middle_name:
 last_name: Adolphe
@@ -67,7 +79,7 @@ max_width: 800px
 # Display links to the page with a preview object on social media.
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: true # Include Schema.org in the HTML head
-og_image: /assets/img/pp.jpeg # The site-wide (default for all links) Open Graph preview image
+og_image: https://madolphe.github.io/assets/img/pp.jpeg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
