@@ -1066,18 +1066,21 @@ li.nav-item:has(.lang-toggle-btn) {
 
 // Teaching page
 .teaching {
-  .teaching-year {
-    background-color: var(--global-theme-color);
-    color: var(--global-hover-text-color);
-    font-size: 0.85rem;
-    margin-top: 0.4rem;
-  }
   .teaching-meta {
     color: var(--global-text-color-light);
     font-size: 0.9rem;
   }
   .teaching-description p:last-child {
     margin-bottom: 0.5rem;
+  }
+  .teaching-session {
+    border-top: 1px solid var(--global-divider-color);
+    padding-top: 0.75rem;
+    margin-top: 0.75rem;
+  }
+  .teaching-session-title {
+    font-weight: 500;
+    margin-bottom: 0.4rem;
   }
   .links a.btn {
     color: var(--global-text-color);
