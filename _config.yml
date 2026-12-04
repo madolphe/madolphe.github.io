@@ -75,7 +75,6 @@ og_image: /assets/img/pp.jpeg # The site-wide (default for all links) Open Graph
 
 github_username: madolphe # your GitHub user name
 gitlab_username: # your GitLab user name
-twitter_username: maximadolphe # your Twitter handle
 mastodon_username: # your mastodon instance+username in the format instance.tld/@username
 linkedin_username: maxime-adolphe-b4bb96178 # your LinkedIn user name
 telegram_username: # your Telegram user name
@@ -228,7 +227,6 @@ plugins:
   - jekyll/scholar
   - jekyll-sitemap
   - jekyll-toc
-  - jekyll-twitter-plugin
   - jekyll-get-json
   - jemoji
 
