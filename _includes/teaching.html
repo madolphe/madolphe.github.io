@@ -1,0 +1,56 @@
+{%- comment -%} Renders site.data.teaching as cards. See _data/teaching.yml for fields. {%- endcomment -%}
+<div class="teaching">
+  {%- for course in site.data.teaching %}
+  <div class="card teaching-card mt-3 p-3">
+    <div class="d-flex justify-content-between align-items-start flex-wrap">
+      <h3 class="card-title font-weight-medium mb-1">{{ course.title }}</h3>
+      <span class="badge teaching-year">{{ course.year }}</span>
+    </div>
+    <p class="teaching-meta mb-2">
+      {%- assign meta = "" | split: "" -%}
+      {%- if course.institution %}{% assign meta = meta | push: course.institution %}{% endif -%}
+      {%- if course.level %}{% assign meta = meta | push: course.level %}{% endif -%}
+      {%- if course.role %}{% assign meta = meta | push: course.role %}{% endif -%}
+      {%- if course.hours %}{% assign meta = meta | push: course.hours %}{% endif -%}
+      {%- if course.language %}{% assign meta = meta | push: course.language %}{% endif -%}
+      {{ meta | join: " &middot; " }}
+    </p>
+    {%- if course.description %}
+    <div class="teaching-description">{{ course.description | markdownify }}</div>
+    {%- endif %}
+    <div class="links">
+      {%- if course.slides %}
+      {%- assign pdf = course.slides | prepend: '/assets/slides/' | relative_url %}
+      <a class="btn btn-sm z-depth-0 teaching-toggle" role="button" data-target="slides-{{ forloop.index }}">
+        <span class="lang-en">Preview slides</span><span class="lang-fr">Aperçu des slides</span>
+      </a>
+      <a href="{{ pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">PDF</a>
+      {%- endif %}
+      {%- if course.slides_url %}
+      <a href="{{ course.slides_url }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">Slides</a>
+      {%- endif %}
+      {%- for m in course.materials %}
+      <a href="{{ m.url }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">{{ m.name }}</a>
+      {%- endfor %}
+    </div>
+    {%- if course.slides %}
+    <div class="teaching-slides" id="slides-{{ forloop.index }}" hidden>
+      <iframe data-src="{{ pdf }}#view=FitH" title="{{ course.title | escape }} — slides" loading="lazy"></iframe>
+    </div>
+    {%- endif %}
+  </div>
+  {%- endfor %}
+</div>
+
+<script>
+  // Toggle the inline PDF preview; the iframe is only loaded on first open.
+  document.querySelectorAll('.teaching-toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var box = document.getElementById(btn.dataset.target);
+      var frame = box.querySelector('iframe');
+      if (!frame.src) frame.src = frame.dataset.src;
+      box.hidden = !box.hidden;
+      btn.classList.toggle('active', !box.hidden);
+    });
+  });
+</script>

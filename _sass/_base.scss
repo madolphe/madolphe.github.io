@@ -1063,3 +1063,46 @@ li.nav-item:has(.lang-toggle-btn) {
   align-items: center;
   margin-left: 10px;
 }
+
+// Teaching page
+.teaching {
+  .teaching-year {
+    background-color: var(--global-theme-color);
+    color: var(--global-hover-text-color);
+    font-size: 0.85rem;
+    margin-top: 0.4rem;
+  }
+  .teaching-meta {
+    color: var(--global-text-color-light);
+    font-size: 0.9rem;
+  }
+  .teaching-description p:last-child {
+    margin-bottom: 0.5rem;
+  }
+  .links a.btn {
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    padding: 0.25rem 1rem;
+    margin-left: 0;
+    &:hover {
+      color: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+    }
+  }
+  .teaching-toggle {
+    cursor: pointer;
+  }
+  .teaching-toggle.active {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+  .teaching-slides {
+    margin-top: 0.75rem;
+    iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 1px solid var(--global-divider-color);
+      border-radius: 4px;
+    }
+  }
+}

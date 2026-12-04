@@ -1,0 +1,56 @@
+# Teaching entries, displayed on /teaching/ (most recent first, as listed here).
+#
+# Fields:
+#   title        (required) course / lecture title
+#   year         (required) e.g. "2025–2026" or 2024
+#   institution  where it was taught
+#   level        e.g. "Master 2", "Engineering school", "PhD course"
+#   role         e.g. "Lecturer", "Teaching assistant"
+#   language     "FR" / "EN"
+#   hours        volume, e.g. "12h"
+#   description  short summary (markdown allowed)
+#   slides       PDF stored in assets/slides/ (file name only) -> preview + download
+#   slides_url   external slides link (Google Slides, Speaker Deck, ...)
+#   materials    extra links: list of {name, url}
+#   placeholder  true = fake entry, to delete once real content is added
+
+- title: "[FAKE] Introduction to machine learning for cognitive science"
+  year: "2025–2026"
+  institution: Université de Bordeaux
+  level: Master 2
+  role: Lecturer
+  language: FR
+  hours: 12h
+  description: >
+    Placeholder course. Supervised learning, model evaluation and a first look at
+    reinforcement learning, with examples from cognitive science experiments.
+  slides: example-slides.pdf
+  materials:
+    - name: Notebook
+      url: https://github.com/madolphe
+  placeholder: true
+
+- title: "[FAKE] Bayesian data analysis for behavioural experiments"
+  year: 2024
+  institution: ENSC
+  level: Engineering school
+  role: Teaching assistant
+  language: EN
+  hours: 8h
+  description: >
+    Placeholder course. Hierarchical models, priors and posterior predictive checks
+    (#BayesianTeam).
+  slides: example-slides.pdf
+  placeholder: true
+
+- title: "[FAKE] Guest lecture: AI for personalised cognitive training"
+  year: 2023
+  institution: Inria Flowers summer school
+  level: PhD course
+  role: Invited speaker
+  language: EN
+  hours: 2h
+  description: >
+    Placeholder talk. Example of an entry with external slides instead of a PDF.
+  slides_url: https://example.com
+  placeholder: true
