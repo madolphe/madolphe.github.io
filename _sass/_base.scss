@@ -1109,3 +1109,30 @@ li.nav-item:has(.lang-toggle-btn) {
     }
   }
 }
+
+// Blog: dark-mode palette for posts embedded as self-contained HTML blocks
+// (e.g. _posts/2026-12-02-mdma.html), which draw everything from these variables.
+html[data-theme="dark"] .mdma-billet {
+  --cds-text-primary: var(--global-text-color);
+  --cds-text-secondary: #a9a9b3;
+  --cds-chart-axis: #8b8b94;
+  --cds-chart-grid: #3a3a44;
+  --cds-chart-muted: #6e6e7a;
+  --cds-chart-reference-tint: rgba(255, 255, 255, 0.05);
+  --mdma-rule: #3a3a44;
+  --mdma-ml-bg: #26262c;
+
+  p, li, summary, h2, h3 {
+    color: var(--cds-text-primary);
+  }
+
+  // diagrams inside "Côté ML" boxes sit on a white card: keep the light palette there
+  details.ml figure {
+    --cds-text-primary: #1d1d1f;
+    --cds-text-secondary: #5e5e66;
+    --cds-chart-grid: #d8d8de;
+    --cds-chart-muted: #a6a6b0;
+    --cds-chart-reference-tint: rgba(110, 110, 130, 0.07);
+    color: #1d1d1f;
+  }
+}
