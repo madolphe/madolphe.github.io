@@ -371,6 +371,10 @@ footer.sticky-bottom {
       .badge {
         color: var(--global-card-bg-color) !important;
         background-color: var(--global-theme-color) !important;
+        // "2025.01 - Présent" is wider than the date column: wrap it inside the badge
+        white-space: normal;
+        max-width: 75px;
+        line-height: 1.35;
       }
     }
   }

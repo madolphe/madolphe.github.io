@@ -7,10 +7,11 @@
   },
   "work": [
     {
-      "name": "CEA CESTA, Le Barp",
+      "name": "CEA CESTA",
       "position": "<span class='lang-en'>Postdoctoral Researcher</span><span class='lang-fr'>Post-doctorant</span>",
-      "startDate": "2025",
+      "startDate": "2025-01",
       "endDate": "",
+      "location": "Le Barp, France",
       "summary": "<span class='lang-en'>Towards bio-inspired world models.</span><span class='lang-fr'>Vers des modèles de monde bio-inspirés.</span>",
       "highlights": [
         "<span class='lang-en'>Injecting computational neuroscience principles (hippocampus, memory, spatial representations) into goal-conditioned planning, positioned against the OGBench benchmark (offline reinforcement learning).</span><span class='lang-fr'>Injection de principes de neurosciences computationnelles (hippocampe, mémoire, représentations spatiales) dans la planification conditionnée par un objectif, positionnée par rapport au benchmark OGBench (apprentissage par renforcement hors ligne).</span>",
@@ -21,8 +22,9 @@
     {
       "name": "<span class='lang-en'>Self-employed, alongside the postdoc</span><span class='lang-fr'>Indépendant, en parallèle du post-doctorat</span>",
       "position": "<span class='lang-en'>Independent AI Consultant</span><span class='lang-fr'>Consultant IA indépendant</span>",
-      "startDate": "2025",
+      "startDate": "2025-01",
       "endDate": "",
+      "location": "Bordeaux, France",
       "summary": "<span class='lang-en'>Consulting, development and training.</span><span class='lang-fr'>Conseil, développement et formation.</span>",
       "highlights": [
         "<span class='lang-en'>Predictive AI solution for a software publisher, designed and deployed end-to-end autonomously (4 months):</span><span class='lang-fr'>Solution d'IA prédictive pour un éditeur de logiciels, conçue et déployée de bout en bout en autonomie (4 mois) :</span><ul><li><span class='lang-en'>Exploratory data analysis &amp; preprocessing</span><span class='lang-fr'>Analyse exploratoire &amp; prétraitement</span></li><li><span class='lang-en'>Model fitting (CatBoost)</span><span class='lang-fr'>Modèle CatBoost</span></li><li><span class='lang-en'>Production deployment with MLflow &amp; Prefect</span><span class='lang-fr'>Mise en production avec MLflow &amp; Prefect</span></li><li><span class='lang-en'>Ongoing client support</span><span class='lang-fr'>Suivi du client</span></li></ul>",
@@ -33,8 +35,9 @@
     {
       "name": "<span class='lang-en'>Onepoint R&amp;D Team</span><span class='lang-fr'>Équipe R&amp;D, onepoint</span>",
       "position": "<span class='lang-en'>Research Consultant (6 months)</span><span class='lang-fr'>Chercheur consultant (6 mois)</span>",
-      "startDate": "2024",
-      "endDate": "2025",
+      "startDate": "2024-08",
+      "endDate": "2025-01",
+      "location": "Bordeaux, France",
       "highlights": [
         "<span class='lang-en'>Supporting and training client companies in AI.</span><span class='lang-fr'>Accompagnement et formation d'entreprises clientes à l'IA.</span>",
         "<span class='lang-en'>Ongoing research on AI for education.</span><span class='lang-fr'>Poursuite d'un axe de recherche sur l'IA pour l'éducation.</span>"
@@ -43,8 +46,9 @@
     {
       "name": "ENSC, <span class='lang-en'>University of Bordeaux</span><span class='lang-fr'>Université de Bordeaux</span>",
       "position": "<span class='lang-en'>Adjunct Lecturer</span><span class='lang-fr'>Chargé de cours</span>",
-      "startDate": "2021",
+      "startDate": "2021-09",
       "endDate": "",
+      "location": "Bordeaux, France",
       "summary": "<span class='lang-en'>Over 100 hours of teaching:</span><span class='lang-fr'>Plus de 100 h d'enseignement :</span>",
       "highlights": [
         "<span class='lang-en'>Introduction to AI and deep learning ~ Bachelor's and Master's level</span><span class='lang-fr'>Introduction à l'IA et au deep learning ~ niveaux Licence et Master</span>",
@@ -53,17 +57,19 @@
       ]
     },
     {
-      "name": "<span class='lang-en'>Inria, Flowers team, Bordeaux</span><span class='lang-fr'>Inria, équipe Flowers, Bordeaux</span>",
+      "name": "<span class='lang-en'>Inria, Flowers team</span><span class='lang-fr'>Inria, équipe Flowers</span>",
       "position": "<span class='lang-en'>Research internship in AI &amp; cognitive science (6 months)</span><span class='lang-fr'>Stage de recherche en IA et sciences cognitives (6 mois)</span>",
-      "startDate": "2020",
-      "endDate": "2020",
+      "startDate": "2020-02",
+      "endDate": "2020-07",
+      "location": "Bordeaux, France",
       "summary": "<span class='lang-en'>Pilot study on the impact of AI-assisted personalization on attention training.</span><span class='lang-fr'>Étude pilote sur l'impact de la personnalisation assistée par IA sur l'entraînement de l'attention.</span>"
     },
     {
-      "name": "<span class='lang-en'>Onepoint R&amp;D Team, Bordeaux</span><span class='lang-fr'>Équipe R&amp;D, onepoint, Bordeaux</span>",
+      "name": "<span class='lang-en'>Onepoint R&amp;D Team</span><span class='lang-fr'>Équipe R&amp;D, onepoint</span>",
       "position": "<span class='lang-en'>Research internship in deep learning (4 months)</span><span class='lang-fr'>Stage de recherche en deep learning (4 mois)</span>",
-      "startDate": "2020",
-      "endDate": "2020",
+      "startDate": "2019-05",
+      "endDate": "2019-08",
+      "location": "Bordeaux, France",
       "summary": "<span class='lang-en'>State of the art and development of methods to detect and classify emotions in videos.</span><span class='lang-fr'>État de l'art et développement de méthodes de détection et de classification des émotions dans la vidéo.</span>"
     }
   ],
@@ -96,8 +102,9 @@
       "institution": "<span class='lang-en'>University of Bordeaux, Inria (Flowers team), onepoint — supervised by Pierre-Yves Oudeyer and Hélène Sauzéon</span><span class='lang-fr'>Université de Bordeaux, Inria (équipe Flowers), onepoint — direction : Pierre-Yves Oudeyer et Hélène Sauzéon</span>",
       "area": "Development and evaluation of AI-based personalization algorithms for attention training",
       "studyType": "<span class='lang-en'>CIFRE PhD in Cognitive Science &amp; AI</span><span class='lang-fr'>Doctorat CIFRE en sciences cognitives et IA</span>",
-      "startDate": "2021",
-      "endDate": "2024",
+      "startDate": "2020-09",
+      "endDate": "2024-09",
+      "location": "Bordeaux, France",
       "score": "",
       "courses": [
         "<span class='lang-en'>Personalization algorithms aiming to maximize learning gains by leveraging curiosity (intrinsic motivation).</span><span class='lang-fr'>Algorithmes de personnalisation visant à maximiser les gains d'apprentissage en s'appuyant sur les leviers de la curiosité (motivation intrinsèque).</span>",
@@ -110,8 +117,9 @@
       "institution": "University of Sherbrooke",
       "area": "<span class='lang-en'>Cognitive Science &amp; AI</span><span class='lang-fr'>Sciences cognitives et IA</span>",
       "studyType": "<span class='lang-en'>Master's Degree</span><span class='lang-fr'>Master</span>",
-      "startDate": "2020",
-      "endDate": "2020",
+      "startDate": "2019-08",
+      "endDate": "2019-12",
+      "location": "Sherbrooke, Canada",
       "score": "",
       "courses": [
         "Machine Learning with the renowned <a href=https://www.youtube.com/@pierre-marcjodoin5991>[Prof Jodoin]</a>",
@@ -126,6 +134,7 @@
       "studyType": "<span class='lang-en'>Engineering Degree</span><span class='lang-fr'>Diplôme d'ingénieur</span>",
       "startDate": "2017",
       "endDate": "2020",
+      "location": "Bordeaux, France",
       "score": "",
       "courses": [
         "Computer Sciences (html, css, php, C#)",
@@ -140,6 +149,7 @@
       "studyType": "<span class='lang-en'>Preparatory Classes (CPGE)</span><span class='lang-fr'>Classes préparatoires (CPGE)</span>",
       "startDate": "2015",
       "endDate": "2017",
+      "location": "Rouen, France",
       "score": "",
       "courses": [
         "<span class='lang-en'>Fundamentals in mathematics and physics.</span><span class='lang-fr'>Fondamentaux en mathématiques et physique.</span>"
@@ -204,8 +214,9 @@
   "volunteer": [
     {
       "country": "Nepal",
-      "startDate": "2017",
-      "endDate": "2017",
+      "startDate": "2018-06",
+      "endDate": "2018-07",
+      "location": "Pokhara, <span class='lang-en'>Nepal</span><span class='lang-fr'>Népal</span>",
       "organization": "IEC Nepal",
       "highlights": [
         "Blog: <a href=https://visionofnepal.wordpress.com/> HERE!</a>",
