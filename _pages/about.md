@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  <a href='https://www.cea.fr'>CEA</a>, <a href='https://www.inria.fr'>Inria</a>, <a href='https://www.groupeonepoint.com'>onepoint</a>, <a href='https://www.u-bordeaux.fr'>Uni Bordeaux</a>, <a href='https://www.inserm.fr'>Inserm</a>
+  <a href='https://www.cea.fr'>CEA</a>, <a href='https://www.inria.fr'>Inria</a>, <a href='https://www.u-bordeaux.fr'>Uni Bordeaux</a>
 
 profile:
   align: right
