@@ -9,33 +9,88 @@
 #   language     "FR" / "EN"
 #   hours        volume, e.g. "12h"
 #   description  short summary (markdown allowed)
+#   image        thumbnail file in assets/img/teaching/
+#   image_alt    alt text for the thumbnail (defaults to the title)
+#   image_credit source/credit shown under the thumbnail (markdown allowed);
+#                required for any image you did not make yourself
 #   sessions     list of sessions (lectures), each with:
 #       title    (required) session title
 #       slides   file in assets/slides/ (.pdf or self-contained .html deck)
 #                -> inline preview + open/download button
 #       td       exercise sheet (TD): file in assets/slides/ or a full URL
+#       solution corrected version of the TD (corrigé): same rules as td
 #       links    extra links: list of {name, url} (notebook, video, ...)
+#
+# English: add the same key with an _en suffix (title_en, year_en, level_en,
+# description_en, and title_en on a session). Shown when the site is switched
+# to English; without it, the French text is shown in both languages.
+# language: "FR" is shown as "Taught in French" in English.
 
 - title: Modèles génératifs
+  title_en: Generative models
   year: "2026–2027"
-  level: M2 IA
+  institution: ENSC
+  level: 3A IA
+  level_en: 3rd-year engineering students, AI track
+  hours: 12h
   language: FR
+  image: generative-models.svg
+  image_alt: Un nuage de points de bruit gaussien transporté vers des points dessinant une poule à lunettes de cyclisme
   description: >
-    Du bruit gaussien aux images, aux sons et aux gestes de robot : générer, c'est
-    transporter. Le cours construit les grandes familles de modèles génératifs —
+    Du bruit gaussien aux images, aux sons, aux gestes de robot… et aux poules en
+    lunettes de vitesse : générer, c'est transporter. Le cours construit les grandes familles de modèles génératifs —
     normalizing flows, VAE, flow matching et diffusion — à partir d'un même
     problème : écrire et maximiser la vraisemblance des données.
+  description_en: >
+    From Gaussian noise to images, sounds, robot motions… and hens in speed
+    goggles: generating is transporting. The course builds the main families of
+    generative models — normalizing flows, VAEs, flow matching and diffusion —
+    from a single problem: writing down and maximizing the likelihood of the data.
   sessions:
-    - title: "Séance 0 — Introduction aux modèles génératifs"
-      slides: generative-models/seance-0-introduction.html
+    - title: "CM — Introduction aux modèles génératifs"
+      title_en: "Lecture — Introduction to generative models"
+      slides: generative-models/cm-introduction.html
+    - title: "TD 1 — Bayes : maximum de vraisemblance contre maximum a posteriori"
+      title_en: "Exercises 1 — Bayes: maximum likelihood vs. maximum a posteriori"
+      td: generative-models/td1-enonce.pdf
+      solution: generative-models/td1-corrige.pdf
+    - title: "TD 2 — Changement de variable"
+      title_en: "Exercises 2 — Change of variables"
+      td: generative-models/td2-enonce.pdf
+      solution: generative-models/td2-corrige.pdf
+    - title: "TD 3 — Le jacobien"
+      title_en: "Exercises 3 — The Jacobian"
+      td: generative-models/td3-enonce.pdf
+      solution: generative-models/td3-corrige.pdf
+    - title: "TD 4 — L'ELBO, de A à Z"
+      title_en: "Exercises 4 — The ELBO, from A to Z"
+      td: generative-models/td4-enonce.pdf
+      solution: generative-models/td4-corrige.pdf
 
 - title: "Fréquentiste ou bayésien ?"
+  title_en: "Frequentist or Bayesian?"
+  year: "depuis 2025"
+  year_en: "since 2025"
+  institution: Université de Bordeaux, ENSC
+  level: M2 Sciences Cognitives, 3A IA
+  level_en: "MSc Cognitive Science (2nd year), 3rd-year engineering students, AI track"
   language: FR
+  image: bayesian.svg
+  image_alt: "Un a priori aux yeux fermés, des données aux yeux écarquillés et un a posteriori sûr de lui, en lunettes de cyclisme"
   description: >
     Qu'est-ce qu'une probabilité ? Deux réponses, deux façons de faire de la
     statistique : p-value, tests d'hypothèse et vraisemblance côté fréquentiste ;
     formule de Bayes, a priori / a posteriori et MCMC côté bayésien — avec leurs
     forces et leurs limites, et des travaux pratiques.
+  description_en: >
+    What is a probability? Two answers, two ways of doing statistics: p-values,
+    hypothesis tests and likelihood on the frequentist side; Bayes' rule, priors /
+    posteriors and MCMC on the Bayesian side — with their strengths and limits,
+    and hands-on exercises.
   sessions:
     - title: Fréquentiste vs bayésien
+      title_en: "Frequentist vs. Bayesian"
       slides: bayesian/frequentist-vs-bayesian.pdf
+    - title: "TD — Introduction aux statistiques bayésiennes (notebook)"
+      title_en: "Exercises — Introduction to Bayesian statistics (notebook)"
+      td: bayesian/td-bayesian-statistics-introduction.ipynb

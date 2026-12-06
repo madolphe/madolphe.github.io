@@ -3,25 +3,49 @@
   {%- for course in site.data.teaching %}
   {%- assign c = forloop.index %}
   <div class="card teaching-card mt-3 p-3">
-    <h3 class="card-title font-weight-medium mb-1">{{ course.title }}</h3>
+    <div class="teaching-header">
+    {%- if course.image %}
+    <figure class="teaching-thumb">
+      <img src="{{ course.image | prepend: '/assets/img/teaching/' | relative_url }}" alt="{{ course.image_alt | default: course.title | escape }}" loading="lazy">
+      {%- if course.image_credit %}<figcaption>{{ course.image_credit | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}
+    </figure>
+    {%- endif %}
+    <div class="teaching-intro">
+    <h3 class="card-title font-weight-medium mb-1">
+      {%- if course.title_en %}<span class="lang-fr">{{ course.title }}</span><span class="lang-en">{{ course.title_en }}</span>{% else %}{{ course.title }}{% endif -%}
+    </h3>
+    {%- assign langs = "fr,en" | split: "," %}
+    {%- for lang in langs %}
     {%- assign meta = "" | split: "" -%}
-    {%- if course.year %}{% assign meta = meta | push: course.year %}{% endif -%}
+    {%- if lang == "en" and course.year_en %}{% assign meta = meta | push: course.year_en %}{% elsif course.year %}{% assign meta = meta | push: course.year %}{% endif -%}
     {%- if course.institution %}{% assign meta = meta | push: course.institution %}{% endif -%}
-    {%- if course.level %}{% assign meta = meta | push: course.level %}{% endif -%}
+    {%- if lang == "en" and course.level_en %}{% assign meta = meta | push: course.level_en %}{% elsif course.level %}{% assign meta = meta | push: course.level %}{% endif -%}
     {%- if course.role %}{% assign meta = meta | push: course.role %}{% endif -%}
     {%- if course.hours %}{% assign meta = meta | push: course.hours %}{% endif -%}
-    {%- if course.language %}{% assign meta = meta | push: course.language %}{% endif %}
-    {%- if meta.size > 0 %}
-    <p class="teaching-meta mb-2">{{ meta | join: " &middot; " }}</p>
+    {%- if course.language %}
+      {%- if lang == "en" and course.language == "FR" %}{% assign meta = meta | push: "Taught in French" %}{% else %}{% assign meta = meta | push: course.language %}{% endif -%}
     {%- endif %}
+    {%- if meta.size > 0 %}
+    <p class="teaching-meta mb-2 lang-{{ lang }}">{{ meta | join: " &middot; " }}</p>
+    {%- endif %}
+    {%- endfor %}
     {%- if course.description %}
+    {%- if course.description_en %}
+    <div class="teaching-description lang-fr">{{ course.description | markdownify }}</div>
+    <div class="teaching-description lang-en">{{ course.description_en | markdownify }}</div>
+    {%- else %}
     <div class="teaching-description">{{ course.description | markdownify }}</div>
     {%- endif %}
+    {%- endif %}
+    </div>
+    </div>
 
     {%- for s in course.sessions %}
     {%- assign id = "slides-" | append: c | append: "-" | append: forloop.index %}
     <div class="teaching-session">
-      <div class="teaching-session-title">{{ s.title }}</div>
+      <div class="teaching-session-title">
+        {%- if s.title_en %}<span class="lang-fr">{{ s.title }}</span><span class="lang-en">{{ s.title_en }}</span>{% else %}{{ s.title }}{% endif -%}
+      </div>
       <div class="links">
         {%- if s.slides %}
         {%- assign url = s.slides | prepend: '/assets/slides/' | relative_url %}
@@ -39,7 +63,11 @@
         {%- endif %}
         {%- if s.td %}
         {%- if s.td contains "://" %}{% assign td = s.td %}{% else %}{% assign td = s.td | prepend: '/assets/slides/' | relative_url %}{% endif %}
-        <a href="{{ td }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">TD</a>
+        <a href="{{ td }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer"><span class="lang-en">Exercises</span><span class="lang-fr">TD</span></a>
+        {%- endif %}
+        {%- if s.solution %}
+        {%- if s.solution contains "://" %}{% assign sol = s.solution %}{% else %}{% assign sol = s.solution | prepend: '/assets/slides/' | relative_url %}{% endif %}
+        <a href="{{ sol }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer"><span class="lang-en">Solution</span><span class="lang-fr">Corrigé</span></a>
         {%- endif %}
         {%- for m in s.links %}
         <a href="{{ m.url }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">{{ m.name }}</a>
